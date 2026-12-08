@@ -1,0 +1,11 @@
+{
+  "plugin.mailgun.name": "Mailgun",
+  "plugin.mailgun.description": "通过 Mailgun API 发送邮件。",
+  "plugin.mailgun.access.apiKey": "API 密钥",
+  "plugin.mailgun.access.region": "API 地区",
+  "plugin.mailgun.access.region.option.us": "美国",
+  "plugin.mailgun.access.region.option.eu": "欧洲",
+  "plugin.mailgun.access.domain": "发信域名",
+  "plugin.mailgun.access.from": "发件地址",
+  "plugin.mailgun.access.to": "收件地址"
+}

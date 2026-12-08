@@ -1,0 +1,11 @@
+{
+  "plugin.mailgun.name": "Mailgun",
+  "plugin.mailgun.description": "Send email through the Mailgun API.",
+  "plugin.mailgun.access.apiKey": "API key",
+  "plugin.mailgun.access.region": "API region",
+  "plugin.mailgun.access.region.option.us": "United States",
+  "plugin.mailgun.access.region.option.eu": "Europe",
+  "plugin.mailgun.access.domain": "Sending domain",
+  "plugin.mailgun.access.from": "Sender address",
+  "plugin.mailgun.access.to": "Recipient address"
+}
