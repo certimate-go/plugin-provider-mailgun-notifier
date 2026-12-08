@@ -1,0 +1,66 @@
+{
+  "provider_type": "mailgun",
+  "repository": "certimate-go/plugin-provider-mailgun-notifier",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "573d895087ef59ae66343ecdb3c51312f6383797",
+  "build_run_id": "48040198719",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 5821581,
+      "sha256": "6542c5628c8e766416dcae21a0d1d0bae14eeccf85b646170d836c5070e707f2"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5477161,
+      "sha256": "fbc4a2336c15187814b15795ac20c5cd6b2a84416a5e44c40129139ed38bccf3"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 5831468,
+      "sha256": "528d79013d578439e8ad43524d5fb149e8df16465a1c71ea5ae871e850a512d7"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5482534,
+      "sha256": "a95e4b223d0ebf7b57f09acd7da7f1ff98d8fc2d396e827e28289c0984968c74"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5238644,
+      "sha256": "8933bacc5ec6dcf00be8efeb4f6f47da5b535160b40411b5cc66d5b1989376aa"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5579495,
+      "sha256": "0e32780665d70c0da4ae13b2426d0f8148d287cf02a05521f27e2e7aa0b04a69"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 5939550,
+      "sha256": "4b4cca75611276097eeb88c04d8260c9fc5b77903ddfc22677a3ad0d0cd04a52"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5334218,
+      "sha256": "48aba7302f450f93ae81ba33ce65787565670e45c794bca8782c6a2e6bab2d63"
+    }
+  ]
+}
